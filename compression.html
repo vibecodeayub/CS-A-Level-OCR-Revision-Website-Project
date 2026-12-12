@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Input, Output and Storage | cs.revision</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+<header>
+    <h2>cs.revision</h2>
+
+    <nav>
+        <a href="../index.html">Home</a>
+    </nav>
+</header>
+
+
+<main>
+    <section>
+        <p>COMPONENT 1 - COMPUTER SYSTEMS</p>
+
+        <h1>Compression, Encryption & Hashing</h1>
+
+        <p>
+            how data is shrunk for storage/transmission, scrambled for privacy, and converted into fixed-size digests for fast lookups and verification.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>Lossy Compression</h2>
+
+        <p>
+            Permanently removes data that is less noticeable to humans (e.g., certain audio frequencies or subtle colour differences). Smaller files, but the original cannot be restored. Good for media like images, audio, and video.
+        </p>
+
+
+        <div>
+            <h2>Lossless Compression</h2>
+
+            <p>
+                Reduces file size without losing any data so the exact original file can be reconstructed. Essential for text, code, spreadsheets, and executables where losing a single bit breaks the file.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>Lossless Compression Algorithms</h2>
+
+        <h3>Run Length Encoding (RLE)</h3>
+
+        <p>
+            Replaces consecutive repeating values with a data value and a count (e.g., AAAAAA becomes A6). Works best on simple images with big blocks of identical colour; can actually increase file size if data changes constantly (like busy text or detailed photos).
+        </p>
+
+        <div>
+            <h3>
+                Dictionary coding
+            </h3>
+
+            <p>
+                Replaces repeated words, phrases, or patterns with shorter references/indices pointing to a dictionary (which must be stored/sent with the data so it can be decoded). Great for text with recurring words/phrases, less worthwhile for tiny/simple files due to dictionary overhead.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-seciton">
+        <h2>Symmetric vs Asymmetric Encryption</h2>
+        
+        <div>
+            <h3>Symmetric encryption</h3>
+            
+            <p>
+                Uses a single shared secret key to both encrypt and decrypt data. Fast, but sharing the key securely between sender and receiver is a challenge.
+            </p>
+        </div>
+        <div>
+            <h3>Asymmetric encryption</h3>
+
+            <p>
+                Uses a mathematically linked pair of keys—a public key (shared openly) and a private key (kept secret). Encrypting with someone's public key means only their private key can decrypt it (solving key distribution, though slower than symmetric).
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>Hashing</h2>
+
+        <p>
+            A hashing algorithm (like SHA or MD5) takes an input of any size and produces a fixed-length hash value. It is a one-way function—you cannot reverse a hash back into the original input, and even a tiny change to the input drastically changes the hash. (Unlike encryption, it isn't meant to be decrypted.)
+        </p>
+
+        <div>
+            <h3>Password storage</h3>
+
+            <p>
+                Stores password hashes instead of plain text so a leaked database doesn't expose raw passwords; login hashes the entered password and compares the result.
+            </p>
+        </div>
+
+        <div>
+            <h3>Hash tables</h3>
+
+            <p>
+                Maps keys to array indices for fast insertion, lookup, and deletion (often O(1) on average). Collisions happen when two different inputs produce the same hash and need handling (e.g., chaining or open addressing).
+            </p>
+        </div>
+    </section>
+</main>
+</body>
+</html>

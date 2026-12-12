@@ -1,0 +1,206 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f6;
+    color: #222222;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+header h2 {
+    font-size: 22px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #555555;
+    font-size: 14px;
+}
+
+main {
+    padding: 80px 8%;
+}
+
+main section:first-child {
+    max-width: 700px;
+    margin-bottom: 100px;
+}
+
+main section:first-child p:first-child {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #777777;
+}
+
+h1 {
+    font-size: 50px;
+    line-height: 1.15;
+    margin: 20px 0;
+}
+ 
+main section:first-child p:nth-of-type(2) {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #666666;
+    max-width: 550px;
+}
+
+main section:first-child a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 13px 24px;
+    background-color: #222222;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 4px;
+}
+
+main section:first-child a:hover {
+    background-color: #444444;
+}
+
+main section:nth-child(2) > div,
+main section:nth-child(3) > div,
+main section:nth-child(4) > div,
+main section:nth-child(5) > div {
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+main section:nth-child(2) h3,
+main section:nth-child(3) h3,
+main section:nth-child(4) h3,
+main section:nth-child(5) h3 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+main section:nth-child(2) > div p,
+main section:nth-child(3) > div p,
+main section:nth-child(4) > div p,
+main section:nth-child(5) > div p {
+    color: #666666;
+    font-size: 14px;
+}
+
+main section:nth-child(2) a,
+main section:nth-child(3) a,
+main section:nth-child(4) a,
+main section:nth-child(5) a {
+    color: #222222;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+main section:nth-child(2) a:hover,
+main section:nth-child(3) a:hover,
+main section:nth-child(4) a:hover,
+main section:nth-child(5) a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    padding: 25px 8%;
+    border-top: 1px solid #e5e5e5;
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+    main {
+        padding: 50px 6%;
+    }
+    h1 {
+        font-size: 38px;
+    }
+    main section:first-child {
+        margin-bottom: 70px;
+    }
+    footer {
+        padding: 25px 6%;
+    }
+}
+
+@media (min-width: 601px) {
+    main section:nth-child(2),
+    main section:nth-child(3),
+    main section:nth-child(4),
+    main section:nth-child(5) {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+    }
+
+    main section:nth-child(2) h2,
+    main section:nth-child(2) > p,
+    main section:nth-child(3) h2,
+    main section:nth-child(3) > p,
+    main section:nth-child(4) h2,
+    main section:nth-child(4) > p,
+    main section:nth-child(5) h2,
+    main section:nth-child(5) > p {
+        grid-column: 1 / -1;
+    }
+}
+
+.content-section {
+    margin-bottom: 60px;
+}
+
+.content-section h2 {
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.content-section div {
+    padding: 20px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.content-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.content-section p {
+    color: #666666;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 750px;
+}
