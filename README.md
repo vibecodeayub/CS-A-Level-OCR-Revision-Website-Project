@@ -4,11 +4,11 @@
 
 # Initial CSS ideas
 
-# Black & white theme
+### Black & white theme
 
-# Simple name design
+### Simple name design
 
-# User-friendly and easy-to-navigate UI
+### User-friendly and easy-to-navigate UI
 
 ## Basic concept
 
