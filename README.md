@@ -4,9 +4,9 @@
 
 # Initial CSS ideas
 
-• Black & white theme
-• Simple name design
-• User-friendly and easy-to-navigate UI
+Black & white theme
+Simple name design
+User-friendly and easy-to-navigate UI
 
 ## Basic concept
 
