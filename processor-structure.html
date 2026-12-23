@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Processor Structure | cs.revision</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>cs.revision</h2>
+
+        <nav>
+            <a href="../index.html">Home</a>
+        </nav>
+    </header>
+<main>
+    <section>
+        <p>COMPONENT 1 - COMPUTER SYSTEMS</p>
+
+        <h1>Processor Structure</h1>
+
+        <p>
+            learn about the structure and function of the processor, including the fetch-decode-execute cycle, registers, and the control unit. This topic is essential for understanding how a computer processes instructions and manages data.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>Main components of the CPU</h2>
+
+        <div>
+            <h3>Arithmetic Logic Unit (ALU)</h3>
+            <p>
+                The ALU performs arithmetic and logical operations on binary data. It is responsible for calculations, comparisons, and decision-making within the CPU.
+            </p>
+        </div>
+
+        <div>
+            <h3>Control Unit (CU)</h3>
+            <p>
+                The Control Unit directs the operation of the processor. It fetches instructions from memory, decodes them, and controls the execution of these instructions by coordinating with other components of the CPU.
+            </p>
+        </div>
+
+        <div>
+            <h3>Registers</h3>
+            <p>
+                Registers are small, high-speed storage locations within the CPU that temporarily hold data and instructions during processing. They facilitate quick access to frequently used values and help improve the overall performance of the processor.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>The Fetch-Decode-Execute Cycle</h2>
+
+        <div>
+            <h3>Fetch</h3>
+            <p>
+                The fetch phase retrieves an instruction from memory and loads it into the CPU for processing. The program counter (PC) keeps track of the address of the next instruction to be fetched.
+            </p>
+        </div>
+
+        <div>
+            <h3>Decode</h3>
+            <p>
+                During the decode phase, the instruction is interpreted by the control unit. The CPU determines what operation needs to be performed and identifies the required operands.
+            </p>
+        </div>
+
+        <div>
+            <h3>Execute</h3>
+            <p>
+                The execute phase involves carrying out the operation identified during the decode phase. The ALU performs the actual computation, and the results are stored in registers or memory.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>CPU Registers</h2>
+
+        <div>
+            <h3>Program Counter (PC)</h3>
+            <p>
+                The Program Counter holds the address of the next instruction to be executed. It is automatically incremented after each instruction fetch, ensuring that the CPU processes instructions in sequence.
+            </p>
+        </div>
+
+        <div>
+            <h3>Memory Address Register (MAR)</h3>
+            <p>
+                The Memory Address Register holds the address of the memory location to be accessed. It is used during the fetch and store operations to specify where data should be read from or written to in memory.
+            </p>
+        </div>
+
+        <div>
+            <h3>Memory Data Register (MDR)</h3>
+            <p>
+                The Memory Data Register holds the data that is being read from or written to memory. It acts as a buffer between the CPU and memory during data transfer operations.
+            </p>
+        </div>
+
+        <div>
+            <h3>Current Instruction Register (CIR)</h3>
+            <p>
+                The Current Instruction Register holds the instruction that is currently being executed. It stores the decoded instruction for immediate use by the CPU.
+            </p>
+        </div>
+
+        <div>
+            <h3>Accumulator (ACC)</h3>
+            <p>
+                The Accumulator is a special-purpose register used to store intermediate results of arithmetic and logical operations. It is often used in conjunction with the ALU during calculations.
+            </p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <h2>Types of Processors</h2>
+
+        <div>
+            <h3>Reduced Instruction Set Computer (RISC)</h3>
+            <p>
+                RISC processors use a simplified set of instructions that can be executed quickly. They are designed for efficiency and speed, often requiring more instructions to perform complex tasks but executing each instruction in a single clock cycle.
+            </p>
+        </div>
+
+        <div>
+            <h3>Complex Instruction Set Computer (CISC)</h3>
+            <p>
+                CISC processors have a larger set of instructions, allowing them to perform complex tasks with fewer instructions. However, this can lead to longer execution times for individual instructions compared to RISC processors.
+            </p>
+        </div>
+    </section>
+</main>
+</body>
+</html>
