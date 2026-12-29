@@ -205,3 +205,93 @@ footer p {
     line-height: 1.7;
     max-width: 750px;
 }
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: rgba(248,248,246,0.92);
+    backdrop-filter: blur(8px);
+    z-index: 10;
+}
+
+nav a:hover {
+    color: #222222;
+}
+
+main section:nth-child(2):not(.content-section) > div,
+main section:nth-child(3):not(.content-section) > div,
+main section:nth-child(4):not(.content-section) > div,
+main section:nth-child(5):not(.content-section) > div {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 24px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+main section:nth-child(2):not(.content-section) > div:hover,
+main section:nth-child(3):not(.content-section) > div:hover,
+main section:nth-child(4):not(.content-section) > div:hover,
+main section:nth-child(5):not(.content-section) > div:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.content-section div {
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 22px 26px;
+    margin-bottom: 16px;
+}
+
+.filter-bar {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 8px 16px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    color: #222222;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.filter-btn.active {
+    background-color: #222222;
+    color: #ffffff;
+    border-color: #222222;
+}
+
+.papers-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.papers-table th,
+.papers-table td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+}
+
+.papers-table th {
+    background-color: #f1f1ed;
+    font-weight: bold;
+}
+
+.papers-table a {
+    color: #222222;
+    text-decoration: underline;
+    margin-right: 12px;
+}
