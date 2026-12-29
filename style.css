@@ -158,26 +158,27 @@ footer p {
 }
 
 @media (min-width: 601px) {
-    main section:nth-child(2),
-    main section:nth-child(3),
-    main section:nth-child(4),
-    main section:nth-child(5) {
+    main section:nth-child(2):not(.content-section),
+    main section:nth-child(3):not(.content-section),
+    main section:nth-child(4):not(.content-section),
+    main section:nth-child(5):not(.content-section) {
         display: grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 30px;
     }
 
-    main section:nth-child(2) h2,
-    main section:nth-child(2) > p,
-    main section:nth-child(3) h2,
-    main section:nth-child(3) > p,
-    main section:nth-child(4) h2,
-    main section:nth-child(4) > p,
-    main section:nth-child(5) h2,
-    main section:nth-child(5) > p {
+    main section:nth-child(2):not(.content-section) h2,
+    main section:nth-child(2):not(.content-section) > p,
+    main section:nth-child(3):not(.content-section) h2,
+    main section:nth-child(3):not(.content-section) > p,
+    main section:nth-child(4):not(.content-section) h2,
+    main section:nth-child(4):not(.content-section) > p,
+    main section:nth-child(5):not(.content-section) h2,
+    main section:nth-child(5):not(.content-section) > p {
         grid-column: 1 / -1;
     }
 }
+
 
 .content-section {
     margin-bottom: 60px;
