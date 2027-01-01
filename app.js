@@ -48,10 +48,15 @@ document.body.appendChild(chatBox);
 const messagesDiv = chatBox.querySelector('.chat-messages');
 const chatForm = chatBox.querySelector('.chat-form');
 const chatInput = chatForm.querySelector('input');
+const chatSubmitBtn = chatForm.querySelector('button');
+
+chatInput.setAttribute('aria-label', 'Type your question');
+toggleBtn.setAttribute('aria-expanded', 'false');
 
 toggleBtn.addEventListener('click', () => {
-    chatBox.classList.toggle('open');
-    if (chatBox.classList.contains('open')) chatInput.focus();
+    const isOpen = chatBox.classList.toggle('open');
+    toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    if (isOpen) chatInput.focus();
 });
 
 function appendMessage(text, sender) {
@@ -66,27 +71,42 @@ function appendMessage(text, sender) {
 chatForm.addEventListener('submit', async (e) => {
     e.preventDefault();
     const question = chatInput.value.trim();
-    if (!question) return;
+    if (!question || chatInput.disabled) return;
 
     appendMessage(question, 'user');
     chatInput.value = '';
-    const loadingMsg = appendMessage('Thinking...', 'bot');
+    chatInput.disabled = true;
+    chatSubmitBtn.disabled = true;
+
+    const loadingMsg = appendMessage('thinking...', 'bot');
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 15000);
 
     try {
         const res = await fetch(WEBHOOK_URL, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
+            signal: controller.signal,
             body: JSON.stringify({
                 message: question,
-                page:document.title,
+                page: document.title,
             })
         });
-    
-        if (!res.ok) throw new Error('Server error');
+
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         loadingMsg.textContent = data.reply || 'No response from server.';
     } catch (error) {
-        loadingMsg.textContent = 'Homelab server offline right now — check the topic notes or past papers!';
+        if (error.name === 'AbortError') {
+            loadingMsg.textContent = 'Request timed out — the homelab model took too long to respond.';
+        } else {
+            loadingMsg.textContent = 'Homelab server offline right now — check the topic notes or past papers!';
+        }
+    } finally {
+        clearTimeout(timeoutId);
+        chatInput.disabled = false;
+        chatSubmitBtn.disabled = false;
+        chatInput.focus();
     }
 });
 });
