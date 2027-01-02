@@ -400,3 +400,8 @@ main section:nth-child(5):not(.content-section) > div:hover {
     cursor: pointer;
     font-size: 13px;
 }
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
